@@ -45,7 +45,7 @@ The main effort is not the models but the rules that keep the results honest:
 
 ## Results (honest, with context)
 
-- **Historical test:** in a walk-forward historical test (2015–2024, over 2,400 trading days, before the sealed period) the primary probability model has an about **6% lower Brier score than the base rate**. That is a small edge, and it is not treated as proven. This period was also used during design, so the estimate may be optimistic. The metric measures forecast accuracy and calibration, not trading returns.
+- A stricter forward-looking re-test showed that the apparent next-day directional edge came from a property of the reference closing-price series rather than from forward-looking information. We report this openly; directional probabilities are not presented as forecasts. The calibrated risk bands are the core output, and live validation continues.
 - **Model search:** a broad recent search found **no new candidate** that passed the pre-registered rules; it was closed rather than tuned further.
 - **Live validation is ongoing.** Acceptance requires a long run of forward, on-time, non-stale live days; that count is still early. No live performance claim is made here.
 - The risk bands are monitored for coverage; nothing beyond what has been measured is claimed.
@@ -54,7 +54,7 @@ The main effort is not the models but the rules that keep the results honest:
 
 **Amaç:** Gram altın (TL) için *dürüstçe kalibre edilmiş* olasılıklar ve risk bantları üretmek; kâr iddiası değil, ölçülebilir güvenilirlik.
 **Yaklaşım:** katmanlı doğrulama, mühürlü sınav, ön-kayıt, çoklu karşılaştırma düzeltmesi, canlı gölge takibi, kör yeniden üretim, bayat veri koruması; her adımda test ve mutasyon testi.
-**Sonuç:** ileriye yürüyen geçmiş testte (2015–2024) taban orana göre yaklaşık %6 Brier iyileşmesi; canlı doğrulama sürüyor, ölçülmemiş iddia yok. Bu dönem tasarım sırasında da kullanıldı; tahmin iyimser olabilir. Ölçü tahmin doğruluğu ve kalibrasyondur, işlem getirisi değildir.
+**Sonuç:** Daha sıkı, ileriye dönük yeniden testte yön tahminindeki görünen üstünlüğün referans kapanış serisinin bir özelliğinden geldiği görüldü; bunu açıkça paylaşıyoruz. Yön olasılıkları tahmin olarak sunulmuyor; ana çıktı kalibre risk bantları, canlı doğrulama sürüyor.
 **Not:** Tüm hakları saklıdır; kod, model ve veri yayımlanmaz. Yatırım tavsiyesi değildir.
 
 ---
