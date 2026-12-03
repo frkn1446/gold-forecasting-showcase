@@ -35,11 +35,11 @@ The main effort is not the models but the rules that keep the results honest:
 - Every step ships with **unit tests and mutation tests** (deliberately broken versions must be caught by the tests).
 - GPU used where it helps; CPU otherwise.
 - A daily **health report** (pipeline steps, data freshness, evidence counters).
-- A single-file, offline **daily panel**: price chart with risk bands, probabilities always shown next to the base rate, a forecast scorecard, and plain-language labels (proven / experimental / information / historical test). No buy/sell language.
+- A single-file, offline **daily panel**: price context, calibrated risk ranges, historical frequencies, honest reliability notes. No buy/sell language.
 
 ![Illustrative panel (desktop)](gorseller/panel_ornek_masaustu.png)
 
-*Illustrative screenshot with synthetic data and an old date; not a live forecast. Driver names are hidden.*
+*Illustrative screenshot with synthetic data and an old date; not a live forecast. The developer view is closed and scorecard values are hidden in this example.*
 
 <img src="gorseller/panel_ornek_mobil.png" alt="Illustrative panel (mobile)" width="300">
 
